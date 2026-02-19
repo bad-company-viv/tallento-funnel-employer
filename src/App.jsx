@@ -19,9 +19,9 @@ const trustStats = [
 ]
 
 const heroPipelineRows = [
-  { name: 'Alex Chen', role: 'Senior Frontend', match: 98 },
-  { name: 'Sarah Miller', role: 'Fullstack Lead', match: 94 },
-  { name: 'Jordan Smith', role: 'UI Engineer', match: 89 }
+  { name: 'Aarav Sharma', role: 'Senior Frontend', match: 98 },
+  { name: 'Priya Nair', role: 'Fullstack Lead', match: 94 },
+  { name: 'Rohan Verma', role: 'UI Engineer', match: 89 }
 ]
 
 const pipelineCandidates = [
@@ -113,7 +113,7 @@ const problemSolutionCards = [
 
 const measuredResultsStats = [
   { value: '19%', label: 'Reduction in Time-to-Hire' },
-  { value: '$1k', label: 'Saved per Hire' },
+  { value: '₹80K', label: 'Saved per Hire' },
   { value: '31%', label: 'Placement Success Rate' },
   { value: '8h', label: 'Avg. Time to Shortlist' }
 ]
